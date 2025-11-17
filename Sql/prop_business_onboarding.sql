@@ -1,0 +1,15 @@
+create table if not exists prop_business_onboarding(
+onboarding_id bigint not null,
+business_name varchar(255) null,
+business_phone varchar(255) null,
+business_email varchar(255) null,
+industry_type varchar(255) null,
+country varchar(255) null,
+whatsapp_account_status varchar(255) null,
+created_by varchar(255) null,
+created_string varchar(255) null,
+last_modified_by varchar(255) null,
+last_modified_string varchar(255) null,
+approved_string varchar(255) null,
+approval_remarks varchar(255) null,
+constraint prop_business_onboarding_pk primary key(onboarding_id));
